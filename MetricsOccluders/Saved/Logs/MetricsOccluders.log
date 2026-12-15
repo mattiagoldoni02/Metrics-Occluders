@@ -4969,3 +4969,6 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.15-19.54.36:367][203]LogEOSShared: FEOSSDKManager::Shutdown EOS_Shutdown Result=[EOS_Success]
 [2026.12.15-19.54.36:370][203]LogXGEController: Cleaning working directory: C:/Users/sebac/AppData/Local/Temp/UnrealXGEWorkingDir/
 [2026.12.15-19.54.36:377][203]LogPakFile: Destroying PakPlatformFile
+[2026.12.15-19.54.38:194][203]LogD3D12RHI: ~FD3D12DynamicRHI
+[2026.12.15-19.54.38:484][203]LogExit: Exiting.
+[2026.12.15-19.54.38:551][203]Log file closed, 12/15/26 20:54:38
